@@ -20,18 +20,18 @@
     }
   },
   "idf.openOcdConfigs": [
-    "board/esp32-wrover-kit-3.3v.cfg"
+    "board/esp32s3-builtin.cfg"
   ],
-  "idf.port": "/dev/ttyUSB0",
-  "idf.currentSetup": "/home/ibeto87/.espressif/v6.1/esp-idf",
+  "idf.port": "COM6",
+  "idf.currentSetup": "C:\\esp\\v6.1\\esp-idf",
   "idf.customExtraVars": {
-    "IDF_TARGET": "esp32"
+    "IDF_TARGET": "esp32s3"
   },
-  "clangd.path": "/home/ibeto87/.espressif/tools/esp-clangd/esp-21.1.3_20260408/esp-clangd/bin/clangd",
+  "clangd.path": "C:\\Espressif\\tools\\esp-clangd\\esp-21.1.3_20260408\\esp-clangd\\bin\\clangd.exe",
   "clangd.arguments": [
     "--background-index",
     "--query-driver=**",
-    "--compile-commands-dir=/home/ibeto87/Wifi_MQTT/build"
+    "--compile-commands-dir=c:\\Users\\salom\\Wif_MQTT_fork\\build"
   ],
   "idf.flashType": "UART"
 }

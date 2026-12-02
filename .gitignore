@@ -81,3 +81,8 @@ Desktop.ini
 *.workspace # General workspace files, can be from various tools
 *.suo       # Visual Studio Solution User Options
 *.sln.docstates # Visual Studio
+
+broker_setup/certs/*.key
+
+main/lab_credentials.h
+main/lab_certificates.h
